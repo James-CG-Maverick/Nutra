@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "195606921520",
+    "firebase_url": "https://nutra-61797-default-rtdb.firebaseio.com",
+    "project_id": "nutra-61797",
+    "storage_bucket": "nutra-61797.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:195606921520:android:433d4a41217e03521a08f5",
+        "android_client_info": {
+          "package_name": "com.monunua.nutra"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDYbeHpaIRqTCtTFmvsKQYFsLoyykXV1ak"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
